@@ -4,6 +4,9 @@
 
 **[Try Jini free → jini.whatsclaw.in](https://jini.whatsclaw.in)** · [Read the white paper](WHITEPAPER.md)
 
+> **Launch offer: until 21 December 2026**, the Chat, Jar and Jo plans are free for everyone who joins. After that,
+> joining is by invite.
+
 Jini is an AI assistant built for Indian life. Ask in English, Hindi, Hinglish or your own language, and Jini:
 
 - 🚌 **Finds the cheapest bus, train or flight** by reading several booking sites at once
