@@ -194,7 +194,8 @@ document test sets run every week, and more Indian sites (trains, government for
 | Jini Jo | ₹9,999 / month | 100 |
 | Jini Pari | ₹29,999 / month | 250 |
 
-During the launch offer, plans under ₹10,000 (Chat, Jar and Jo) have been free; after it, joining is by invite.
+**Launch offer: until 21 December 2026**, plans under ₹10,000 (Chat, Jar and Jo) are free for everyone who joins.
+After it ends, joining is by invite.
 Current prices and offers are always shown in the app.
 
 ---
